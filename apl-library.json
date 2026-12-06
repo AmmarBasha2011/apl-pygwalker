@@ -1,0 +1,20 @@
+{
+  "name": "pygwalker",
+  "package": "pygwalker",
+  "version": "1.0.0",
+  "title": "مكتبة pygwalker — مكتبة bin للغة APL للغة APL",
+  "description": "مكتبة bin للغة APL. كلمات عربية للغة APL تلف حزمة bin.",
+  "entry": "pygwalker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygwalker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygwalker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygwalker"
+}
